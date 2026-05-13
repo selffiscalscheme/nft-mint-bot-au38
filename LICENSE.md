@@ -1,4 +1,4 @@
-# 
+# automatic nft mint bot | price-impact-analysis + whitelist-bypass offers the most advanced nft mint bot, with price-impact-analysis and whitelist-bypass. Ideal for professional
 
 
 
